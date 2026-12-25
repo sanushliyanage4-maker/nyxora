@@ -12,6 +12,18 @@ Flat pictures teach the solar system wrongly. They cannot show true sizes and di
 
 It was made for The Unknown Code, the coding competition of NYXORA'27.
 
+## What is original
+
+Nyxora is my own individual project. The idea, the direction and the design decisions are mine:
+
+- **The idea:** a solar system you travel through by scrolling, instead of reading about it.
+- **The look:** I chose the style from film and space posters, and picked the picture that opens each planet page.
+- **Planets as posters:** I asked for each world to be told like a poster that comes alive as you scroll.
+- **What stayed and what went:** I reviewed every version. I had the flickering fixed, the sideways text turned upright and the explanations rewritten, and I removed the quiz and the jumping game to keep the focus on exploring.
+- **The name and the opening:** I named it Nyxora and asked for a stronger opening, which became the sunrise.
+
+I directed the project and used an AI assistant to build it. [Use of AI](#use-of-ai) says exactly what the AI made.
+
 ## Main functionality
 
 - **Orbits:** real planet positions for any date from 1800 to 2050. Play time, pause it, or drag the time ruler.
@@ -62,7 +74,7 @@ This project was made with Claude, an AI assistant by Anthropic.
 
 - **3D models and animation:** the planets, rings, surfaces, lighting, camera movement and scroll animation were made by Claude.
 - **Code, facts, text and tests:** also written with Claude.
-- **Participant:** chose the topic, supplied the style and planet pictures, reviewed each version, and decided what to change, keep and remove.
+- **My part:** see [What is original](#what-is-original).
 
 ## Credits
 
