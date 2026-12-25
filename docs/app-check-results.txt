@@ -1,4 +1,4 @@
-PASS  Opens from the project folder without a server: ready in 10.6 s
+PASS  Opens without a server or installation: ready in 5.4 s
 PASS  Coastlines load, so Earth has land
 PASS  Scrolling the opening leads to the orbits
 PASS  Orbits view runs smoothly: 60 frames a second
@@ -6,15 +6,19 @@ PASS  Any date can be chosen: 20 July 1969
 PASS  Pause stops time and play restarts it
 PASS  Sunlight takes about 8 minutes to reach Earth: Reached Earth after 8 min 10 s
 PASS  True distances can be switched on
+PASS  Planet pages run smoothly: 60 frames a second
+PASS  No errors in the browser console (orbits)
+10 of 10 checks passed, Fri Dec 25 2026
+PASS  Every graphics program compiles: 31 programs
 PASS  All 11 worlds open with every chapter and no broken text
 PASS  Scrolling opens the inside of a world and lights up its layers: layer 4 of 5 lit
 PASS  A place turns to face the viewer
-PASS  Planet pages run smoothly: 60 frames a second
+PASS  No errors in the browser console (worlds)
+5 of 5 checks passed, Fri Dec 25 2026
 PASS  All 121 size comparisons give a sensible answer
 PASS  The worlds menu opens, and Escape closes it
 PASS  An unknown address falls back to the orbits
 PASS  Nothing is cut off on a 360 px phone
 PASS  Works with the reduced motion setting
-PASS  No errors in the browser console
-
-18 of 18 checks passed, Fri Dec 25 2026
+PASS  No errors in the browser console (layout)
+6 of 6 checks passed, Fri Dec 25 2026

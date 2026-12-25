@@ -38,13 +38,11 @@ JavaScript, GLSL, HTML, CSS and [three.js](https://threejs.org) release 128.
 
 | File | Contents |
 |---|---|
-| `index.html`, `style.css` | The page and its look |
-| `data.js` | Facts, orbit numbers, places, layers and missions |
-| `world.js` | Orbit maths, the 3D scene, and painting the surfaces |
-| `shaders.js` | Programs for the graphics chip |
-| `camera.js` | Camera movement, labels and the drawing loop |
-| `story.js` | The scrolling page of each world |
-| `views.js` | Opening, orbits, time controls, sizes and menu |
+| `index.html` | The page and its controls |
+| `style.css` | The look, the phone layout and the text animation |
+| `script.js` | Facts, graphics programs, orbit maths, 3D scene, camera and controls |
+| `assets/` | Planet pictures |
+| `tests/` | Automatic checks |
 
 ## Tests
 
@@ -56,7 +54,7 @@ node tests/facts.test.js     # numbers against NASA's fact sheet
 node tests/app-check.js      # opens the app in Edge or Chrome and uses it
 ```
 
-All 31 checks passed on 25 December 2026. The results are in [`docs`](docs).
+All 34 checks passed on 25 December 2026. The results are in [`docs`](docs).
 
 ## Use of AI
 

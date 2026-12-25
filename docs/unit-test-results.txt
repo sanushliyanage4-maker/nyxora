@@ -1,25 +1,30 @@
-✔ Diameters match NASA (1.2037ms)
-ℹ largest difference 0.00 percent
-✔ Masses match NASA (2.0051ms)
-ℹ largest difference 1.03 percent, for pluto
-✔ Gravity matches NASA (0.2724ms)
-ℹ largest difference 0.03 m/s2, for venus
-✔ Axial tilts match NASA (0.2381ms)
-ℹ largest difference 0.00 degrees, for mercury
-✔ Year lengths match NASA (0.8229ms)
-ℹ largest difference 0.02 percent, for earth
-✔ Kepler's equation is solved for every orbit shape used (5.4743ms)
+✔ Kepler's equation is solved for every orbit shape used (8.2747ms)
 ℹ largest error 8.9e-16 radians
-✔ Earth is closest to the Sun in early January 2027 (4.2624ms)
+✔ Earth is closest to the Sun in early January 2027 (7.1936ms)
 ℹ closest on 2027-01-04 at 0.9833 AU
-✔ Great conjunction: Jupiter and Saturn almost touch on 21 December 2020 (0.41ms)
-✔ Transit of Venus: Venus crosses the Sun on 6 June 2012 (0.1788ms)
-✔ Transit of Mercury: Mercury crosses the Sun on 11 November 2019 (0.1681ms)
-✔ Mars makes its record close approach on 27 August 2003 (0.1432ms)
-✔ Mars is opposite the Sun on 16 January 2025 (0.3549ms)
-✔ Year lengths shown in the app match the orbit data (0.3727ms)
+✔ Great conjunction: Jupiter and Saturn almost touch on 21 December 2020 (0.6138ms)
+ℹ 0.11 degrees apart
+✔ Transit of Venus: Venus crosses the Sun on 6 June 2012 (0.2884ms)
+ℹ 0.16 degrees from the centre of the Sun
+✔ Transit of Mercury: Mercury crosses the Sun on 11 November 2019 (0.7341ms)
+ℹ 0.02 degrees from the centre of the Sun
+✔ Mars makes its record close approach on 27 August 2003 (0.2643ms)
+ℹ 0.3730 AU from Earth, published value 0.3727
+✔ Mars is opposite the Sun on 16 January 2025 (0.3108ms)
+ℹ 175.7 degrees from the Sun
+✔ Year lengths shown in the app match the orbit data (0.4931ms)
 ℹ largest difference 0.65 percent, for Neptune
-ℹ tests 13
-ℹ pass 13
+ℹ pass 8
 ℹ fail 0
-ℹ duration_ms 168.142
+✔ Diameters match NASA (6.036ms)
+ℹ largest difference 0.00 percent
+✔ Masses match NASA (0.5246ms)
+ℹ largest difference 1.03 percent, for pluto
+✔ Gravity matches NASA (0.3875ms)
+ℹ largest difference 0.03 m/s2, for venus
+✔ Axial tilts match NASA (1.83ms)
+ℹ largest difference 0.00 degrees, for mercury
+✔ Year lengths match NASA (0.5129ms)
+ℹ largest difference 0.02 percent, for earth
+ℹ pass 5
+ℹ fail 0
