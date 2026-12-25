@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nyxora solar system explorer</title>
+<meta name="claude:search" content="An interactive 3D solar system explorer for science learners. Scroll through a cinematic poster story for the Sun, eight planets, the Moon and Pluto: fly to landmarks, and cut each world open. Drag a time ruler to see real orbits for any date, and compare sizes. Dark, film-like look with thin, widely spaced titles. Also called a planetarium, orrery or astronomy app.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@200;300;400;500;600&family=Zen+Kaku+Gothic+New&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-mode="cover">
+<canvas id="gl" tabindex="0" aria-label="3D view of the orbits. Drag or use the arrow keys to turn it, plus and minus to zoom."></canvas>
+<img id="photo" alt="" hidden>
+<div id="labels"></div>
+
+<header>
+  <a class="mark" href="#orbits">Nyxora</a>
+  <nav aria-label="Views"><a href="#orbits">Orbits</a><a href="#sizes">Sizes</a></nav>
+  <button id="worlds" aria-haspopup="dialog"><i aria-hidden="true"></i>Worlds</button>
+</header>
+
+<dialog id="menu" aria-label="Worlds, in order from the Sun">
+  <button id="shut" aria-label="Close"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 2 18 18M18 2 2 18"/></svg></button>
+  <ol></ol>
+</dialog>
+
+<main>
+  <section id="cover" aria-label="Opening" tabindex="0">
+    <div class="runway"><div class="stage">
+      <h1 id="title" aria-label="Nyxora">NYXORA</h1>
+      <div id="enterBox">
+        <p id="meaning">You are in Earth's shadow. Scroll, and the Sun comes up.</p>
+        <button id="enter" disabled>Start at the Sun</button><button id="skip" disabled>See all orbits</button>
+        <p id="load" role="status">Getting the paints ready</p>
+      </div>
+    </div></div>
+  </section>
+
+  <section id="orbits" aria-labelledby="oh" hidden>
+    <h2 id="oh" class="sr">Orbits</h2>
+    <p id="note"></p>
+    <div id="pulse" role="status" hidden><b id="pt"></b><span id="pw"></span></div>
+    <div id="dock">
+      <button id="play" aria-label="Pause time"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="go" d="M8 5 19 12 8 19Z"/><path class="stop" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.500z"/></svg></button>
+      <div id="when"><b id="day">1</b><span id="mon"></span><label class="sr" for="date">Pick a date</label><input type="date" id="date" min="1800-01-01" max="2050-12-31"></div>
+      <fieldset class="seg"><legend>Each second</legend>
+        <label><input type="radio" name="speed" value="1"><span>Day</span></label><label><input type="radio" name="speed" value="7" checked><span>Week</span></label><label><input type="radio" name="speed" value="30"><span>Month</span></label>
+      </fieldset>
+      <fieldset class="seg"><legend>Distances</legend>
+        <label><input type="radio" name="scale" value="0" checked><span>Easy to see</span></label><label><input type="radio" name="scale" value="1"><span>True</span></label>
+      </fieldset>
+      <div class="extra"><button id="today">Today</button><button id="light">Follow sunlight</button></div>
+      <canvas id="ruler" role="slider" tabindex="0" aria-label="Time ruler. Drag, or use the arrow keys, to move through the years." aria-valuemin="1800" aria-valuemax="2050" aria-valuenow="2026"></canvas>
+    </div>
+  </section>
+
+  <article id="story" tabindex="0" aria-label="World story" hidden></article>
+  <nav id="chapters" aria-label="Chapters" hidden></nav>
+
+  <section id="sizes" aria-labelledby="sh" hidden>
+    <h2 id="sh" class="sr">Compare two worlds at the same scale</h2>
+    <div class="pick up"><label for="wa">Above the line</label><select id="wa"></select></div>
+    <div class="pick down"><label for="wb">Below the line</label><select id="wb"></select></div>
+    <p id="fit"></p><p id="pull"></p><p id="tiny" hidden></p>
+    <div id="stats"></div>
+  </section>
+</main>
+
+<noscript>This app draws its worlds with JavaScript. Turn it on to continue.</noscript>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="data.js"></script>
+<script src="shaders.js"></script>
+<script src="world.js"></script>
+<script src="camera.js"></script>
+<script src="story.js"></script>
+<script src="views.js"></script>
+</body>
+</html>

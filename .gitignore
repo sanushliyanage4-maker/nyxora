@@ -1,0 +1,5 @@
+.claude/
+# the documentation PDF holds personal details, so it is handed in separately
+docs/*.pdf
+docs/documentation.html
+docs/cover-art.jpg
