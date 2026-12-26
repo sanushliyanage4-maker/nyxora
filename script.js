@@ -2322,7 +2322,7 @@ function moveCamera(dt) {
     g.th = nearAngle(g.th, f.th);
     C0.t.lerpVectors(f.t, g.t, e);
     for (const k of ['x', 'y', 'th', 'ph', 'roll']) C0[k] = mix(f[k], g[k], e);
-    C0.d = Math.exp(mix(Math.log(f.d), Math.log(g.d), e)) + Math.sin(Math.PI * e) * 0.3 * f.t.distanceTo(g.t);
+    C0.d = Math.exp(mix(Math.log(f.d), Math.log(g.d), e)) + Math.sin(Math.PI * e) * 0.5 * f.t.distanceTo(g.t);
     if (flight.k >= 1) flight = null;
   } else {
     const s = calm.matches || S.cut ? 1 : 1 - Math.exp(-dt * 6.5);
@@ -2356,7 +2356,7 @@ function moveCamera(dt) {
 }
 
 function advance(dt) {
-  if (S.mode === 'orbits' && S.play && !S.pulse && !S.drag) {
+  if (S.mode === 'orbits' && S.play && !S.pulse && !S.drag && !flight) {
     S.jd += dt * S.speed;
     if (S.jd > HI) {
       S.jd = HI;
@@ -2426,7 +2426,7 @@ function dress(dt) {
       else b.ax.quaternion.slerp(b.home, soft(1.5));
     }
     if (w.id === 'earth') {
-      u.k.value = S.mode === 'cover' ? 120 : 34;
+      u.k.value = mix(120, 34, clamp((S.sunK - 0.15) / 0.85, 0, 1));
       u.sparks.value = S.mode === 'cover' ? 1 : 0;
     }
     b.g.position.copy(b.pos);
